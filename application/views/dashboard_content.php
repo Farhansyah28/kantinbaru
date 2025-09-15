@@ -4,7 +4,7 @@
     <div class="small-box bg-info">
       <div class="inner">
         <h3><?php echo format_rupiah($pendapatan_kantin_putra ?? 0); ?></h3>
-        <p>Pendapatan Kantin Putra Hari Ini</p>
+        <p>Pendapatan Kantin Putra Hari Iniwoi</p>
       </div>
       <div class="icon">
         <i class="ion ion-male"></i>
